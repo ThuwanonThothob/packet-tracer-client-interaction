@@ -31,10 +31,6 @@ Clients such as desktop PCs request services from servers. This activity uses a 
    - On the **OSI Model** tab, click **Next Layer >>** repeatedly and read the explanation for each inbound and outbound layer.
    - Repeat for the other events.
 
-![Event list](screenshots/01-event-list.png)
-![OSI model view of a PDU](screenshots/02-pdu-osi-model.png)
-![Web page displayed on the PC](screenshots/03-web-page.png)
-
 ---
 
 ## What happens, in order
