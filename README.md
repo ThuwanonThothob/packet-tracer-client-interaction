@@ -31,9 +31,6 @@ Clients such as desktop PCs request services from servers. This activity uses a 
    - On the **OSI Model** tab, click **Next Layer >>** repeatedly and read the explanation for each inbound and outbound layer.
    - Repeat for the other events.
 
-![Event list](screenshots/01-event-list.png)
-![OSI model view of a PDU](screenshots/02-pdu-osi-model.png)
-![Web page displayed on the PC](screenshots/03-web-page.png)
 
 ---
 
@@ -71,18 +68,6 @@ The filters hide TCP and ARP events. In reality TCP carries the web page (which 
 - How to use Simulation mode, event filters, and the OSI Model tab to follow a PDU
 - Which transport protocol each application protocol uses (DNS over UDP, HTTP over TCP)
 - How a single server can offer multiple services to a client
-
-## Files
-
-```
-.
-├── README.md
-├── client-interaction.pka    # Packet Tracer activity file
-└── screenshots/
-    ├── 01-event-list.png
-    ├── 02-pdu-osi-model.png
-    └── 03-web-page.png
-```
 
 ## Source
 
